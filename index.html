@@ -102,10 +102,10 @@ DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
 FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
 </pre></template>
-  <link rel="preload" id="webCode" as="script" href="lps-assets/app.4e734d52df6e3db5.js" integrity="sha256-TnNNUt9uPbWNnDAH9EG8GRy+Qe5G4meFnwdXFsLHv94=">
+  <link rel="preload" id="webCode" as="script" href="lps-assets/app.16274d49ae056f93.js" integrity="sha256-FidNSa4Fb5PVDD/9IHDTZQ7AX00aiM8+rGbHDpKXmHw=">
   <script id="webPiano" data-src="lps-assets/piano-keys.6f935dce2f1fc7e0.bin" data-integrity="sha256-b5Ndzi8fx+CUD7jjJG0mpTon0in7xVJnP22jiVpuzPk=" data-bytes="1665525">(()=>{const e=document.currentScript;setTimeout(()=>document.getElementById("opening")?.classList.add("slow"),1e4),e.ready=fetch(e.dataset.src,{integrity:e.dataset.integrity}).then(t=>t.ok?t.arrayBuffer():null).then(t=>t?.byteLength===Number(e.dataset.bytes)?new Uint8Array(t):null).catch(()=>null)})();
 </script>
-  <style id="openingStyle">html{overflow:hidden}html body{width:100%;max-width:100vw;height:100dvh;margin:0;overflow:clip;visibility:hidden}#opening{position:fixed;inset:0;z-index:500;background:#fffcf5;display:grid;place-items:center;align-content:center;text-align:center;color:#233954;visibility:visible;font:600 15px/1.6 system-ui,sans-serif;gap:10px;padding:12px;pointer-events:auto;animation:none}#opening svg{width:76px;height:76px}#opening strong{font:700 27px/1.5 Songti SC,STSong,serif;letter-spacing:.16em;text-indent:.16em}#opening .boot-line{position:static;order:1;margin:3px 0;width:126px;height:4px;background:#e5e3db;border-radius:5px;overflow:hidden}#opening i{display:block;width:44%;height:100%;border-radius:inherit;background:#3371b1;animation:none}#opening .open-retry,#opening .open-wait,#opening.failed :is(.boot-line,strong),#opening.slow:not(.failed) .open-failed{display:none}#opening:is(.slow,.failed) .open-retry,#opening.slow:not(.failed) .open-wait{display:block}#opening a{display:block;width:fit-content;margin:12px auto;padding:10px 22px;border-radius:14px;line-height:24px;text-decoration:none;background:#185eaa;color:#fff;border:1px solid}#opening a:focus-visible{outline:3px solid #16538c;outline-offset:3px}@media(max-height:265px){#opening svg{width:49px;height:49px}#opening.slow strong{display:none}#opening{gap:6px;padding:6px}#opening a{margin:7px auto}}@media(prefers-reduced-motion:no-preference){#opening i{animation:open-wait 1.2s ease-in-out infinite alternate}}@keyframes open-wait{to{transform:translate(126%)}}
+  <style id="openingStyle">html{overflow:hidden}html body{width:100%;max-width:100vw;height:100dvh;margin:0;overflow:clip;visibility:hidden}body:not([data-view])>:not(#opening,svg){display:none!important}#opening{position:fixed;inset:0;z-index:500;background:#fffcf5;display:grid;place-items:center;align-content:center;text-align:center;color:#233954;visibility:visible;font:600 15px/1.6 system-ui,sans-serif;gap:10px;padding:12px;pointer-events:auto;animation:none}#opening svg{width:76px;height:76px}#opening strong{font:700 27px/1.5 Songti SC,STSong,serif;letter-spacing:.16em;text-indent:.16em}#opening .boot-line{position:static;order:1;margin:3px 0;width:126px;height:4px;background:#e5e3db;border-radius:5px;overflow:hidden}#opening i{display:block;width:44%;height:100%;border-radius:inherit;background:#3371b1;animation:none}#opening .open-retry,#opening .open-wait,#opening.failed :is(.boot-line,strong),#opening.slow:not(.failed) .open-failed{display:none}#opening:is(.slow,.failed) .open-retry,#opening.slow:not(.failed) .open-wait{display:block}#opening a{display:block;width:fit-content;margin:12px auto;padding:10px 22px;border-radius:14px;line-height:24px;text-decoration:none;background:#185eaa;color:#fff;border:1px solid}#opening a:focus-visible{outline:3px solid #16538c;outline-offset:3px}@media(max-height:265px){#opening svg{width:49px;height:49px}#opening.slow strong{display:none}#opening{gap:6px;padding:6px}#opening a{margin:7px auto}}@media(prefers-reduced-motion:no-preference){#opening i{animation:open-wait 1.2s ease-in-out infinite alternate}}@keyframes open-wait{to{transform:translate(126%)}}
 </style>
 </head>
 <body>
@@ -247,7 +247,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     <symbol id="guideHelp" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 1 1 4 3c-.7.3-1 .6-1 1.7m0 3h.01"/></symbol>
   </svg>
 
-  <link rel="stylesheet" id="webStyles" href="lps-assets/app.1d5e67b356e9fd57.css" integrity="sha256-HV5ns1bp/VdTuJoKbNfEcBXwWd9YMLCkgL0yj0T6EJc=">
+  <link rel="stylesheet" id="webStyles" href="lps-assets/app.124be04199897f2f.css" integrity="sha256-EkvgQZmJfy91qLKlpFVWqBmDOAw82CP2+B4moSDA0Kk=">
   <span id="typeMeasure" aria-hidden="true">一</span>
   <header class="topbar">
     <button class="brand" data-nav="welcome" aria-current="page" aria-label="回到小琴星首页">
@@ -999,6 +999,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 
   <dialog id="operationGuide" aria-labelledby="guideTitle" aria-modal="true"></dialog>
   <div id="modalOverlay" class="modal-overlay" hidden><div id="modal" class="modal" role="dialog" aria-modal="true"><button id="modalClose" class="modal-close" aria-label="关闭">×</button><div id="modalContent"></div></div></div>
+  <div id="saveConflict" role="alert" hidden>主备不一致，已暂停保存。新增练习仅在本页，刷新或关页会丢失。</div>
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
   <span id="recNotice" role="status"></span>
   <div id="recChip" class="rec-chip">
@@ -1261,8 +1262,8 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <span id="damper-81" data-light="!1614720:6575" data-firm="!1621295:10921" data-hold="h4B2bU9GOgAAAAAAAIiAd2xVSDkkAAAAAACJgHhqV0k4IQAAAAAAiYB3aVZHNh4AAAAAAA==" data-light-rms="0.28345" data-correlation="-0.29274"></span>
 <span id="damper-84" data-light="!1632216:5470" data-firm="!1637686:9254" data-hold="iYBmZkosAAAAAAAAAIuAbWpLKB0AAAAAAACLgGxoSB4LAAAAAAAAjIBraEgeBgAAAAAAAA==" data-light-rms="0.24559" data-correlation="-0.55546"></span>
 <span id="damper-87" data-light="!1646940:6800" data-firm="!1653740:11785" data-hold="iIBvY1M2LQAAAAAAAIiAbVtOMBwAAAAAAACJgG1cTDAaAAAAAAAAiYBqW0kwFgAAAAAAAA==" data-light-rms="0.14279" data-correlation="0.14079"></span></div>
-  
   <script>(()=>{const o=document.getElementById("opening"),l=document.getElementById("webStyles"),n=document.getElementById("webCode"),d=document.getElementById("webPiano");let s;const a=e=>{s=e,o.classList.add("failed")};async function m(e){const t=[l,d,n],r=new AbortController,i=setTimeout(()=>r.abort(),1e4);try{await Promise.all(t.slice(t.indexOf(e)).map(async c=>{const w=c.href||c.dataset.src,p=c.integrity||c.dataset.integrity,u=async b=>{try{const f=await fetch(w,{cache:b,integrity:p,signal:r.signal});return f.ok?(await f.arrayBuffer(),!0):!1}catch{return!1}};c!==e&&await u("force-cache")||r.signal.aborted||await u("reload")}))}finally{clearTimeout(i)}return!r.signal.aborted}if(o.querySelector("a").onclick=async e=>{if(e.preventDefault(),s){const t=s;if(s=null,o.classList.remove("failed"),o.classList.add("slow"),!await m(t))return a(t)}location.reload()},!getComputedStyle(document.body).getPropertyValue("--ui-ink"))return a(l);function y(e){const t=document.createElement("script"),r=i=>{i.filename===e&&a(n)};window.addEventListener("error",r),t.integrity=n.integrity,t.src=e,t.onload=t.onerror=()=>{if(window.removeEventListener("error",r),o.classList.contains("failed"))return;if(document.body.dataset.view){o.remove(),document.getElementById("openingStyle").remove();return}const i=performance.getEntriesByType("navigation")[0];e===n.href&&i?.type==="reload"?y(n.href+"?retry="+Date.now()):a(n)},document.head.append(t)}async function g(){const e=await d.ready;if(!e)return a(d);document.getElementById("piano-bank").samples=e,y(n.href)}g()})();
 </script>
+  
 </body>
 </html>
